@@ -18,6 +18,16 @@
 <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=Cairo:wght@300;400;600;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="4-heroR.jpg">
 <link rel="stylesheet" href="styles.css">
+<style>
+.formula-grid{align-items:start}
+.chip details{width:100%}
+.chip summary{display:flex;flex-direction:column;gap:.42rem;list-style:none;cursor:pointer;position:relative;padding-inline-end:1.5rem}
+.chip summary::-webkit-details-marker{display:none}
+.chip summary::after{content:"+";position:absolute;inset-inline-end:0;top:-.1rem;font:600 1.25rem/1 "Montserrat",sans-serif;color:#C9A15F}
+.chip details[open] summary::after{content:"\2212"}
+.chip .brief{margin:.75rem 0 0;padding-top:.7rem;border-top:1px solid rgba(94,58,138,.16);font-size:.88rem;line-height:1.75;color:#4A3663}
+.chip.lead .brief{border-top-color:rgba(231,200,142,.3);color:#EFE3FB}
+</style>
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
@@ -71,46 +81,24 @@
   <section class="scene light" id="anatomy">
     <div class="section-head">
       <p class="eyebrow">THE FORMULA</p>
-      <h2>تسعة مكونات.. تركيبة واحدة</h2>
-      <p class="sub">التركيبة الكاملة فيها ١٧ مكوّن فعّال — ودي التسعة اللي بنشرحهم هنا.</p>
+      <h2>١٥ مكوّن.. تركيبة واحدة</h2>
+      <p class="sub">التركيبة فيها ١٧ مكوّن فعّال — ودي أهم ١٥ منهم. اضغطي على أي مكوّن تعرفي دوره.</p>
     </div>
     <ul class="formula-grid">
-      <li class="chip lead">
-        <span class="cname">Hydrolyzed Collagen</span>
-        <span class="car">كولاجين مُتحلّل — ترطيب وملمس ناعم</span>
-      </li>
-      <li class="chip">
-        <span class="cname">Hyaluronic Acid</span>
-        <span class="car">حمض الهيالورونيك — ترطيب</span>
-      </li>
-      <li class="chip">
-        <span class="cname">Niacinamide</span>
-        <span class="car">النياسيناميد — عناية يومية بالبشرة</span>
-      </li>
-      <li class="chip">
-        <span class="cname">Copper Tripeptide&#8209;1</span>
-        <span class="car">ببتيد النحاس — مظهر البشرة وملمسها</span>
-      </li>
-      <li class="chip">
-        <span class="cname">Alpha-Arbutin</span>
-        <span class="car">ألفا أربوتين — توحيد لون البشرة</span>
-      </li>
-      <li class="chip">
-        <span class="cname">Ectoin</span>
-        <span class="car">إكتوين — حماية من الجفاف</span>
-      </li>
-      <li class="chip">
-        <span class="cname">Ceramides NP / AP / EOP</span>
-        <span class="car">سيراميدات — دعم حاجز البشرة</span>
-      </li>
-      <li class="chip">
-        <span class="cname">Panthenol</span>
-        <span class="car">بانثينول — تهدئة وترطيب</span>
-      </li>
-      <li class="chip">
-        <span class="cname">Tocopherol · Vitamin E</span>
-        <span class="car">فيتامين E — مضاد أكسدة</span>
-      </li>
+      <li class="chip lead"><details><summary><span class="cname">Hydrolyzed Collagen</span><span class="car">كولاجين مُتحلّل — ترطيب وملمس ناعم</span></summary><p class="brief">جزيئات كولاجين صغيرة بتساعد البشرة تحتفظ بالترطيب وتدّيها ملمس ناعم.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Hyaluronic Acid</span><span class="car">حمض الهيالورونيك — ترطيب</span></summary><p class="brief">بيجذب الميّه وبيثبّتها على سطح البشرة، فتحسّي براحة وترطيب طول اليوم.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Niacinamide</span><span class="car">النياسيناميد — عناية يومية بالبشرة</span></summary><p class="brief">فيتامين B3 بيدخل في العناية اليومية علشان ملمس متوازن ومظهر أنضف للبشرة.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Copper Tripeptide&#8209;1</span><span class="car">ببتيد النحاس — مظهر البشرة وملمسها</span></summary><p class="brief">ببتيد معروف في منتجات العناية بالبشرة، بيدّي مظهر أنعم وأكتر نضارة.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Alpha-Arbutin</span><span class="car">ألفا أربوتين — توحيد لون البشرة</span></summary><p class="brief">بيتستخدم في منتجات العناية علشان يدعم مظهر لون بشرة أكتر تناسق.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Ectoin</span><span class="car">إكتوين — حماية من الجفاف</span></summary><p class="brief">جزيء بيساعد البشرة تحتفظ بالترطيب وتتحمّل الجو اللي حواليها.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Ceramides NP / AP / EOP</span><span class="car">سيراميدات — دعم حاجز البشرة</span></summary><p class="brief">دهون موجودة طبيعي في البشرة، بتدعم حاجزها وتساعد على الحفاظ على الترطيب.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Panthenol</span><span class="car">بانثينول — تهدئة وترطيب</span></summary><p class="brief">فيتامين B5 بيرطّب وبيهدّي البشرة وبيخلّيها مريحة.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Tocopherol · Vitamin E</span><span class="car">فيتامين E — مضاد أكسدة</span></summary><p class="brief">مضاد أكسدة بيتستخدم في العناية بالبشرة ويساعد على الحفاظ على نعومتها.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Ferulic Acid</span><span class="car">حمض الفيروليك — مضاد أكسدة</span></summary><p class="brief">مضاد أكسدة نباتي بيتحط جنب فيتامين E في منتجات العناية بالبشرة.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Camellia Sinensis Leaf Extract</span><span class="car">مستخلص الشاي الأخضر — عناية ولطافة</span></summary><p class="brief">مستخلص نباتي بيتحط في العناية بالبشرة علشان مضادات الأكسدة وإحساس التهدئة.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Squalane</span><span class="car">سكوالين — ترطيب خفيف</span></summary><p class="brief">زيت خفيف بيرطّب البشرة من غير ما يسيب إحساس تقيل.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Allantoin</span><span class="car">ألانتوين — تهدئة</span></summary><p class="brief">مكوّن لطيف بيهدّي البشرة وبيخلّي ملمسها ناعم.</p></details></li>
+      <li class="chip"><details><summary><span class="cname">Jojoba</span><span class="car">زيت الجوجوبا — نعومة</span></summary><p class="brief">زيت نباتي قريب من دهون البشرة الطبيعية، بيرطّب وبيدّي نعومة.</p></details></li>
     </ul>
     <p class="foot-note">مش سحر. مكونات معروفة، متجمعة صح.</p>
   </section>
