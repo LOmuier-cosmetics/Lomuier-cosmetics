@@ -306,3 +306,37 @@ p{margin:0}
 
 /* ---------- v8: keep intrinsic image heights honest (width/height attrs present) ---------- */
 .box-card img,.box-mini img,.card .cimg img{height:auto}
+
+/* ---------- v9: no pinned scenes, lighter scrolling ---------- */
+.pin{height:auto;padding:12vh var(--pad)}
+.sticky{position:static;height:auto;padding:0;overflow:visible}
+#open .sticky{display:flex;flex-direction:column;align-items:center;gap:2.2rem;text-align:center}
+.reveal-stage{position:static;display:block;order:2}
+.reveal-stage > *{grid-area:auto}
+.box-mini{display:none}
+.jar-photo{opacity:1;width:min(84vw,520px)}
+.cap{position:static;max-width:34ch;inset-inline:auto;margin-inline:auto;order:1}
+.cap-a{order:1}
+.cap-b{order:3;opacity:1}
+.marquee.paused .row{animation-play-state:paused}
+
+/* cheap reveal: scroll-driven where supported, nothing otherwise */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .section-head,.macro-photo,.macro-copy,.card,.formula-grid,.finale > *,.faq-mini li{
+      animation:rvIn linear both;
+      animation-timeline:view();
+      animation-range:entry 8% cover 32%;
+    }
+  }
+}
+@keyframes rvIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+@media (max-width:860px){
+  .pin{height:auto;padding:9vh var(--pad)}
+  .grain{display:none}
+  .dust{display:none}
+  .topbar{backdrop-filter:none;background:rgba(11,4,19,.92)}
+  .topbar.on-light{background:rgba(247,241,252,.97)}
+  .jar-photo{width:min(88vw,420px)}
+}
