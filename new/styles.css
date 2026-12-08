@@ -303,3 +303,6 @@ p{margin:0}
 }
 .card h3{margin-top:0}
 @media (max-width:860px){.card .n{aspect-ratio:auto;font-size:2rem}}
+
+/* ---------- v8: keep intrinsic image heights honest (width/height attrs present) ---------- */
+.box-card img,.box-mini img,.card .cimg img{height:auto}
