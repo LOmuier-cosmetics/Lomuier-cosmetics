@@ -87,6 +87,18 @@
 .chip details[open] summary::after{content:"\2212"}
 .chip .brief{margin:.75rem 0 0;padding-top:.7rem;border-top:1px solid rgba(94,58,138,.16);font-size:.88rem;line-height:1.75;color:#4A3663}
 .chip.lead .brief{border-top-color:rgba(231,200,142,.3);color:#EFE3FB}
+/* Q&A: which version suits me */
+.qa{list-style:none;padding:0;margin:2.6rem auto 0;width:min(760px,100%);display:grid;gap:.7rem}
+.qa li{background:#fff;border:1px solid rgba(94,58,138,.12);border-radius:14px;box-shadow:0 16px 34px -24px rgba(46,23,71,.5);padding:1rem 1.15rem}
+.qa details{width:100%}
+.qa summary{display:block;list-style:none;cursor:pointer;position:relative;padding-inline-end:1.7rem;font-family:"El Messiri",serif;font-size:1.02rem;line-height:1.6;color:#3A1F5E}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;inset-inline-end:0;top:.05em;font:600 1.25rem/1 "Montserrat",sans-serif;color:#C9A15F}
+.qa details[open] summary::after{content:"\2212"}
+.qa .ans{margin:.85rem 0 0;padding-top:.75rem;border-top:1px solid rgba(94,58,138,.16);font-size:.92rem;line-height:1.9;color:#4A3663}
+.qa .ans span{display:block;margin-bottom:.5rem}
+.qa .ans span:last-child{margin-bottom:0}
+.qa .ans b{font-weight:600;color:#5E3A8A}
 </style>
 </head>
 <body>
@@ -198,22 +210,60 @@
           <figure class="cimg"><img loading="lazy" decoding="async" src="new/1-age40.jpg" width="640" height="512" alt="علبة Lomuier +40"></figure>
           <h3><i class="n">+40</i></h3>
           <p class="ctitle">وقت البداية</p>
-          <p class="cbody">ابدئي الاهتمام بدري.</p>
+          <p class="cbody">من ٢٠ لـ ٤٠ · كل أنواع البشرة</p>
         </article>
         <article class="card c2">
           <figure class="cimg"><img loading="lazy" decoding="async" src="new/2-age50.jpg" width="640" height="512" alt="علبة Lomuier +50"></figure>
           <h3><i class="n">+50</i></h3>
           <p class="ctitle">وقت الاهتمام</p>
-          <p class="cbody">عناية منتظمة كل يوم.</p>
+          <p class="cbody">من ٤٠ لـ ٥٠ · العادية والجافة</p>
         </article>
         <article class="card c3">
           <figure class="cimg"><img loading="lazy" decoding="async" src="new/3-age60.jpg" width="640" height="512" alt="علبة Lomuier +60"></figure>
           <h3><i class="n">+60</i></h3>
           <p class="ctitle">وقت التميّز</p>
-          <p class="cbody">جمالك في كل سنّ.</p>
+          <p class="cbody">فوق ٥٠ · العادية المعرّضة للجفاف</p>
         </article>
       </div>
     </div>
+  </section>
+
+  <!-- 5b · أنهي نسخة تناسبك؟ -->
+  <section class="scene cream" id="suit">
+    <div class="section-head">
+      <p class="eyebrow">WHICH ONE IS YOURS</p>
+      <h2>أنهي نسخة تناسبك؟</h2>
+      <p class="sub">دوسي على أي سؤال، والجواب يفتح تحته.</p>
+    </div>
+    <ul class="qa">
+      <li><details><summary>إيه المناسب لسنّي؟</summary>
+        <div class="ans">
+          <span><b>+40</b> من ٢٠ لـ ٤٠ سنة، وأي نوع بشرة.</span>
+          <span><b>+50</b> من ٤٠ لـ ٥٠، للبشرة العادية والجافة.</span>
+          <span><b>+60</b> فوق الخمسين، للبشرة العادية اللي بتتعرض لجفاف شديد.</span>
+        </div>
+      </details></li>
+      <li><details><summary>بشرتي دهنية؟</summary>
+        <div class="ans">
+          <span><b>+40</b> هو الاختيار. البشرة في العشرينات والتلاتين بتقابل جفاف أكتر من تجاعيد، فـ +40 بيشتغل كمرطب، والكولاجين البسيط اللي فيه بيعوّض أي نقص في البشرة.</span>
+          <span><b>+60</b> مش للبشرة الدهنية: السيراميدات الدهنية نسبتها فيه عالية وممكن تسد المسام.</span>
+          <span>ولو بشرتك عادية أو جافة: <b>+50</b> من ٤٠ لـ ٥٠.</span>
+        </div>
+      </details></li>
+      <li><details><summary>بشرتي فيها جفاف؟</summary>
+        <div class="ans">
+          <span><b>+50</b> لما التجاعيد تبان ومعاها جفاف: كولاجين أكتر بيعوّض الجفاف، وبعدها البشرة تبدأ ترمّم.</span>
+          <span>ولو الجفاف شديد في سن النضج: <b>+60</b>.</span>
+        </div>
+      </details></li>
+      <li><details><summary>إزاي أستخدمه؟</summary>
+        <div class="ans">
+          <span>أول مرة مرة واحدة في اليوم، والأفضل بليل. بعد كده مرتين في اليوم.</span>
+          <span>الصبح؟ يفضل تتجنبي الشمس.</span>
+          <span>واغسلي وشك بالماء أو أي غسول قبل الكريم.</span>
+        </div>
+      </details></li>
+    </ul>
   </section>
 
   <!-- 6 · المعرض -->
