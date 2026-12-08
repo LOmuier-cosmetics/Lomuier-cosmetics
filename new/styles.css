@@ -290,3 +290,6 @@ p{margin:0}
   .chip .car{font-size:.83rem;line-height:1.55}
   .chip.lead{grid-column:1/-1}
 }
+
+/* ---------- v6: balance the formula heading ---------- */
+#anatomy .section-head h2{text-wrap:balance}
