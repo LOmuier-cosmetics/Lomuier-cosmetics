@@ -270,3 +270,6 @@ p{margin:0}
   font-size:clamp(2.6rem,6.4vw,4rem);line-height:1;color:#5E3A8A;letter-spacing:.01em;
 }
 @media (max-width:860px){.card .n{aspect-ratio:16/11;font-size:3.1rem}}
+
+/* ---------- v4: gallery marquee must start at the left edge (RTL overflow) ---------- */
+.marquee{direction:ltr}
