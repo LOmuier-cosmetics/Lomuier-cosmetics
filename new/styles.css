@@ -293,3 +293,13 @@ p{margin:0}
 
 /* ---------- v6: balance the formula heading ---------- */
 #anatomy .section-head h2{text-wrap:balance}
+
+/* ---------- v7: real front-panel artwork in the age cards ---------- */
+.card .cimg{margin:0}
+.card .cimg img{width:100%;height:auto;border-radius:13px;display:block;background:#F4ECFA}
+.card .n{
+  display:block;width:auto;aspect-ratio:auto;border-radius:0;background:none;box-shadow:none;
+  font-size:clamp(1.8rem,3.4vw,2.1rem);color:#5E3A8A;letter-spacing:.02em;margin-top:.85rem;
+}
+.card h3{margin-top:0}
+@media (max-width:860px){.card .n{aspect-ratio:auto;font-size:2rem}}
