@@ -132,6 +132,15 @@
 @media(min-width:900px){.rev-row{gap:1.1rem}}
 /* v10 · mockup cards fill the 5:4 frame */
 .card .cimg img{aspect-ratio:5/4;object-fit:cover;object-position:center}
+/* v12 · شريط الحكاية وروابط الفوتر */
+.storybar{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;max-width:1100px;margin:0 auto;padding:1.1rem clamp(1rem,4vw,2.5rem) 1.3rem;background:#0E0A14;border-top:1px solid rgba(201,161,95,.18)}
+.storybar a{display:flex;flex-direction:column;gap:.15rem;text-decoration:none;padding:.55rem .7rem;border:1px solid rgba(201,161,95,.28);border-radius:12px;transition:border-color .2s,background .2s}
+.storybar a:hover{border-color:rgba(201,161,95,.7);background:rgba(201,161,95,.07)}
+.storybar span{color:#F3EEF8;font-size:.9rem;font-weight:600}
+.storybar em{color:#C9A15F;font-style:normal;font-size:.74rem}
+@media(max-width:640px){.storybar{grid-template-columns:repeat(2,1fr);padding:.9rem 1rem 1rem}.storybar span{font-size:.84rem}.storybar em{font-size:.7rem}}
+.footer .guides{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center;margin:.2rem 0 1rem;font-size:.86rem}
+.footer .guides a{color:#C9A15F;text-decoration:none;border-bottom:1px solid rgba(201,161,95,.35);padding-bottom:2px}
 </style>
 </head>
 <body>
@@ -165,6 +174,14 @@
       </div>
     </div>
   </section>
+
+  <!-- 1.5 · شريط الحكاية -->
+  <nav class="storybar" aria-label="اقرأي الحكاية">
+    <a href="collagen-story.html"><span>الحكاية</span><em>٢٨ لـ ٤٥ يوم</em></a>
+    <a href="collagen-cream-guide.html"><span>كريم الكولاجين</span><em>بيعمل إيه</em></a>
+    <a href="40-50-60-difference.html"><span>+٤٠ · +٥٠ · +٦٠</span><em>الفرق بينهم</em></a>
+    <a href="when-to-start-collagen.html"><span>إمتى تبدأي</span><em>العلامات</em></a>
+  </nav>
 
   <!-- 2 · الكشف -->
   <section class="scene pin dark" id="open">
@@ -399,6 +416,12 @@
 
 <footer class="footer">
   <img loading="lazy" decoding="async" src="new/11-29-logo.png" alt="Lomuier">
+  <nav class="guides" aria-label="صفحات مساعدة">
+    <a href="collagen-story.html">الحكاية كاملة</a>
+    <a href="collagen-cream-guide.html">كريم الكولاجين بيعمل إيه</a>
+    <a href="40-50-60-difference.html">الفرق بين +40 و+50 و+60</a>
+    <a href="when-to-start-collagen.html">إمتى تبدأي تستخدميه</a>
+  </nav>
   <p class="legal">مسجل بهيئة الدواء المصرية برقم COSMTOL26129208 · سجل تجاري 164152 · الرقم الضريبي 780-237-021</p>
   <div class="social">
     <a href="https://www.instagram.com/lomuier.7471685" target="_blank" rel="noopener">إنستجرام</a>
