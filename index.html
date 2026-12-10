@@ -111,9 +111,9 @@
 .price-list li{background:rgba(255,255,255,.07);border:1px solid rgba(231,200,142,.34);border-radius:999px;padding:.42rem .85rem;font-size:.88rem;color:#EFE3FB;font-family:"El Messiri",serif}
 .price-list b{font-family:"El Messiri",serif;font-weight:700;color:#E7C88E;margin-inline-start:.3rem}
 .real-strip{margin-top:2.8rem}
-.real-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
-.real-row figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:#150A22;box-shadow:0 24px 50px -30px rgba(0,0,0,.9)}
-.real-row img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain}
+.real-row{display:flex;gap:.75rem;overflow-x:auto;padding:.2rem .2rem 1rem;scroll-snap-type:x mandatory}
+.real-row figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:#150A22;box-shadow:0 24px 50px -30px rgba(0,0,0,.9);flex:none;height:clamp(240px,26vw,320px);scroll-snap-align:start}
+.real-row img{display:block;width:auto;height:100%;object-fit:contain}
 .real-row figcaption{position:absolute;inset-inline:0;bottom:0;padding:.75rem .8rem .6rem;font-size:.78rem;background:linear-gradient(transparent,rgba(11,4,19,.9))}
 @media(min-width:860px){
   .real-row{display:flex;gap:.75rem;overflow-x:auto;padding:.2rem .2rem 1rem;scroll-snap-type:x mandatory}
