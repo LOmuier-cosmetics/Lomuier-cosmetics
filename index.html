@@ -121,6 +121,10 @@
   .real-row img{width:auto;height:100%;aspect-ratio:auto}
 }
 @media(max-width:520px){.price-hero bdi{font-size:1.7rem}}
+/* 6b · المميزات والمكونات */
+.feat-row{display:flex;gap:.85rem;overflow-x:auto;padding:.2rem .2rem 1.1rem;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.feat-row figure{margin:0;flex:none;scroll-snap-align:center;border-radius:14px;overflow:hidden;background:#150A22;box-shadow:0 26px 52px -32px rgba(46,23,71,.7)}
+.feat-row img{display:block;height:clamp(320px,62vh,600px);width:auto;object-fit:contain}
 </style>
 </head>
 <body>
@@ -329,6 +333,20 @@
         <figure><img decoding="async" src="new/1-cta50.jpg" width="600" height="800" alt="علبة Lomuier +50 الحقيقية"><figcaption>نسخة +50</figcaption></figure>
         <figure><img decoding="async" src="new/1-real60fix.jpg" width="600" height="800" alt="علبة Lomuier +60 الحقيقية"><figcaption>نسخة +60</figcaption></figure>
       </div>
+    </div>
+  </section>
+
+  <!-- 6b · المميزات والمكونات -->
+  <section class="scene cream" id="benefits">
+    <div class="section-head">
+      <p class="eyebrow">BENEFITS &amp; INGREDIENTS</p>
+      <h2>المميزات والمكونات</h2>
+      <p class="sub">فوائد الكريم ومكوناته وطريقة استخدامه، صورة ورا صورة.</p>
+    </div>
+    <div class="feat-row" id="featRow">
+      <figure><img loading="lazy" decoding="async" src="new/1-81-feat-renew.jpg" width="825" height="1600" alt="Lomuier كولاجين كريم — ترطيب وتجديد ونضارة"></figure>
+      <figure><img loading="lazy" decoding="async" src="new/4-82-feat-glow.jpg" width="960" height="1280" alt="Lomuier — إشراقة البشرة"></figure>
+      <figure><img loading="lazy" decoding="async" src="new/3-83-feat-ingredients.jpg" width="800" height="1600" alt="المكونات الأساسية وطريقة الاستخدام — Lomuier كولاجين كريم"></figure>
     </div>
   </section>
 
