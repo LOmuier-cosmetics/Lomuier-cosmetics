@@ -125,6 +125,11 @@
 .feat-row{display:flex;gap:.85rem;overflow-x:auto;padding:.2rem .2rem 1.1rem;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
 .feat-row figure{margin:0;flex:none;scroll-snap-align:center;border-radius:14px;overflow:hidden;background:#150A22;box-shadow:0 26px 52px -32px rgba(46,23,71,.7)}
 .feat-row img{display:block;height:clamp(320px,62vh,600px);width:auto;object-fit:contain}
+/* 6c · آراء العملاء */
+.rev-row{display:flex;gap:1rem;overflow-x:auto;padding:.25rem .25rem 1.2rem;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.rev-row figure{margin:0;flex:none;width:min(86vw,352px);aspect-ratio:4/5;scroll-snap-align:center;border-radius:16px;overflow:hidden;background:#150A22;box-shadow:0 0 0 1px rgba(231,200,142,.22),0 30px 60px -34px rgba(0,0,0,.95)}
+.rev-row img{display:block;width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){.rev-row{gap:1.1rem}}
 </style>
 </head>
 <body>
@@ -347,6 +352,20 @@
       <figure><img loading="lazy" decoding="async" src="new/1-81-feat-renew.jpg" width="825" height="1600" alt="Lomuier كولاجين كريم — ترطيب وتجديد ونضارة"></figure>
       <figure><img loading="lazy" decoding="async" src="new/4-82-feat-glow.jpg" width="960" height="1280" alt="Lomuier — إشراقة البشرة"></figure>
       <figure><img loading="lazy" decoding="async" src="new/3-83-feat-ingredients.jpg" width="800" height="1600" alt="المكونات الأساسية وطريقة الاستخدام — Lomuier كولاجين كريم"></figure>
+    </div>
+  </section>
+
+  <!-- 6c · آراء العملاء -->
+  <section class="scene dark reviews" id="reviews">
+    <div class="section-head">
+      <p class="eyebrow">CUSTOMER VOICES</p>
+      <h2>آراء العملاء</h2>
+      <p class="sub">لقطات من فيديوهات عملائنا.</p>
+    </div>
+    <div class="rev-row" id="revRow">
+      <figure><img loading="lazy" decoding="async" src="new/1-rev-card-1.jpg" width="1080" height="1350" alt="لقطة من فيديو عميلة مع كريم Lomuier كولاجين"></figure>
+      <figure><img loading="lazy" decoding="async" src="new/2-rev-card-2.jpg" width="1080" height="1350" alt="لقطة من فيديو عميلتين مع علب Lomuier كولاجين"></figure>
+      <figure><img loading="lazy" decoding="async" src="new/3-rev-card-3.jpg" width="1080" height="1350" alt="لقطة من فيديو عميلة ماسكة برطمان Lomuier كولاجين"></figure>
     </div>
   </section>
 
