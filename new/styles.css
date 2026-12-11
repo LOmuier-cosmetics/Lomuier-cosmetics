@@ -336,7 +336,7 @@ p{margin:0}
   .pin{height:auto;padding:9vh var(--pad)}
   .grain{display:none}
   .dust{display:none}
-  .topbar{backdrop-filter:none;background:rgba(11,4,19,.92)}
+  .topbar{backdrop-filter:none;background:#0B0413}
   .topbar.on-light{background:rgba(247,241,252,.97)}
   .jar-photo{width:min(88vw,420px)}
 }
