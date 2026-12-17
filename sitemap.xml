@@ -1,47 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/new/39-front_hi.jpg</image:loc>
+      <image:title>علبة كريم كولاجين لوميير Lomuier</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/new/2-hero3boxes.jpg</image:loc>
+      <image:title>علب لوميير الثلاثة +40 و+50 و+60</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/real.jpg</image:loc>
+      <image:title>برطمان كريم كولاجين لوميير ٥٠ جم</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/box40.jpg</image:loc>
+      <image:title>علبة لوميير +40</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/box50.jpg</image:loc>
+      <image:title>علبة لوميير +50</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/box60.jpg</image:loc>
+      <image:title>علبة لوميير +60</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/collagen-story.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/new/2-hero3boxes.jpg</image:loc>
+      <image:title>علب كريم كولاجين لوميير</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/real.jpg</image:loc>
+      <image:title>كريم كولاجين لوميير</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/collagen-cream-guide.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/real.jpg</image:loc>
+      <image:title>كريم كولاجين لوميير ٥٠ جم</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/new/2-hero3boxes.jpg</image:loc>
+      <image:title>العلب الثلاثة لوميير</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/40-50-60-difference.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/box40.jpg</image:loc>
+      <image:title>لوميير +40</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/box50.jpg</image:loc>
+      <image:title>لوميير +50</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/box60.jpg</image:loc>
+      <image:title>لوميير +60</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/when-to-start-collagen.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/new/2-hero3boxes.jpg</image:loc>
+      <image:title>علب لوميير +40 و+50 و+60</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/real.jpg</image:loc>
+      <image:title>برطمان كريم كولاجين لوميير</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/cream-collagen.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/new/23-13-47-hero.webp</image:loc>
+      <image:title>كريم كولاجين لوميير</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/box40.jpg</image:loc>
+      <image:title>علبة لوميير +40</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/collagen-cream-face.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/2-k-applying-cream.webp</image:loc>
+      <image:title>طريقة استخدام كريم كولاجين لوميير</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/real.jpg</image:loc>
+      <image:title>كريم كولاجين لوميير</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/egyptian-collagen-cream.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/new/39-front_hi.jpg</image:loc>
+      <image:title>واجهة علبة كريم كولاجين لوميير</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/real.jpg</image:loc>
+      <image:title>برطمان كريم كولاجين لوميير</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/cream-collagen-oily-skin.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/box40.jpg</image:loc>
+      <image:title>لوميير +40 للبشرة الدهنية</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/cream-collagen-dry-skin.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/box50.jpg</image:loc>
+      <image:title>لوميير +50 للبشرة الجافة</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/cream-collagen-sensitive-skin.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://lomuier-cosmetics.github.io/Lomuier-cosmetics/images/real.jpg</image:loc>
+      <image:title>كريم كولاجين لوميير للبشرة الحساسة</image:title>
+    </image:image>
   </url>
 </urlset>
