@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-<head><link rel="stylesheet" href="new/motion.css?v=1"><script defer src="new/motion.js?v=1"></script>
+<head><link rel="stylesheet" href="new/motion.css?v=1">
+<link rel="stylesheet" href="new/header.css">
+<script defer src="new/header.js"></script>
+<script defer src="new/motion.js?v=1"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>كريم كولاجين مصري: الترخيص والتصنيع والسعر | لوميير</title>
@@ -131,14 +134,26 @@
 }
 </script>
 </head>
-<body>
+<body class="has-sitebar">
 <div class="grain" aria-hidden="true"></div>
 
-<header class="topbar" id="topbar">
-  <a class="brand" href="./" aria-label="Lomuier">
+<header class="sitebar">
+  <a class="brand" href="./" aria-label="Lomuier — الرئيسية">
     <img width="240" height="138" decoding="async" src="new/11-29-logo.png" alt="Lomuier — Age just a number">
   </a>
-  <a class="pill" href="https://lomuier-cosmetics.myeasyorders.com/" target="_blank" rel="noopener">اطلبي دلوقتي</a>
+  <nav aria-label="القائمة">
+    <a class="txt" href="shop.html">المتجر</a>
+    <a class="txt" href="collagen-story.html">الحكاية</a>
+    <a class="txt" href="collagen-cream-guide.html">الدليل</a>
+    <div class="tools">
+      <button class="iconbtn" type="button" data-lm-search aria-label="ابحثي في الموقع">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <a class="iconbtn" href="https://lomuier-cosmetics.myeasyorders.com/products/lomuier-collagen-cream" target="_blank" rel="noopener" aria-label="السلة في المتجر">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1.2 12H7.2L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+      </a>
+    </div>
+  </nav>
 </header>
 
 <main>
@@ -248,5 +263,23 @@
   <svg viewBox="0 0 32 32" aria-hidden="true"><path fill-rule="evenodd" d="M19.11 17.205c-.372 0-1.088 1.39-1.518 1.39a.63.63 0 0 1-.315-.1c-.802-.402-1.504-.817-2.163-1.447-.545-.516-1.146-1.29-1.46-1.963a.426.426 0 0 1-.073-.215c0-.33.99-.945.99-1.49 0-.143-.73-2.09-.832-2.335-.143-.372-.214-.487-.6-.487-.187 0-.36-.043-.53-.043-.302 0-.53.115-.746.315-.688.645-1.032 1.318-1.06 2.264v.114c-.015.99.472 1.977 1.017 2.78 1.23 1.82 2.506 3.41 4.554 4.34.616.287 2.035.888 2.722.888.817 0 2.15-.515 2.478-1.318.13-.33.244-.73.244-1.088 0-.058 0-.144-.03-.215-.1-.172-2.434-1.39-2.678-1.39zm-2.908 7.593c-1.747 0-3.48-.53-4.942-1.49L7.793 24.41l1.132-3.337a8.955 8.955 0 0 1-1.72-5.272c0-4.955 4.04-8.995 8.997-8.995S25.2 10.845 25.2 15.8c0 4.958-4.04 8.998-8.998 8.998zm0-19.798c-5.96 0-10.8 4.842-10.8 10.802 0 1.964.53 3.898 1.546 5.574L5 27.176l5.974-1.92a10.807 10.807 0 0 0 16.03-9.455c0-5.958-4.842-10.8-10.802-10.8z"/></svg>
 </a>
 
+<nav class="bottombar" aria-label="تنقل سريع">
+  <a href="shop.html" aria-current="page">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1.5 10h-13L4 9Z"/><path d="M8.5 9a3.5 3.5 0 0 1 7 0"/></svg>
+    المتجر
+  </a>
+  <a href="https://lomuier-cosmetics.myeasyorders.com/checkout" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1.2 12H7.2L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+    السلة
+  </a>
+  <a href="https://wa.me/201017562084" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.1A8 8 0 1 1 20 12Z"/></svg>
+    واتساب
+  </a>
+  <a href="tel:+201017562084">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h3l2 5-2.5 1.5a11 11 0 0 0 4 4L15 12l5 2v3a2 2 0 0 1-2.2 2A16 16 0 0 1 5 6.2 2 2 0 0 1 7 4Z"/></svg>
+    اتصل
+  </a>
+</nav>
 </body>
 </html>
