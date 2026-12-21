@@ -1,0 +1,69 @@
+/* Lomuier · الترويسة الموحّدة والبار السفلي — تُحمّل في كل الصفحات */
+:root{
+  --lm-deep:#0B0413; --lm-stage:#12071f; --lm-gold:#C9A15F;
+  --lm-cream:#F7F1FC; --lm-paper:#FBF7FE; --lm-line:rgba(201,161,95,.18);
+}
+.sitebar{
+  position:fixed;top:0;inset-inline:0;z-index:60;height:64px;
+  display:flex;align-items:center;gap:.9rem;
+  padding-inline:clamp(1rem,4vw,2.5rem);
+  background:rgba(11,4,19,.84);backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(255,255,255,.07);
+  font-family:"Cairo",system-ui,sans-serif;
+}
+.sitebar .brand img{height:36px;width:auto;display:block;filter:drop-shadow(0 2px 10px rgba(165,122,208,.35))}
+.sitebar nav{display:flex;align-items:center;gap:1.1rem;margin-inline-start:auto;font-size:.9rem;font-weight:600;color:var(--lm-cream)}
+.sitebar nav a.txt{opacity:.82;transition:opacity .2s;text-decoration:none;color:inherit}
+.sitebar nav a.txt:hover,.sitebar nav a.txt[aria-current]{opacity:1}
+.sitebar nav a.txt[aria-current]{color:var(--lm-gold)}
+.sitebar .tools{display:flex;align-items:center;gap:.35rem;margin-inline-start:.35rem}
+.sitebar .iconbtn{
+  width:38px;height:38px;display:grid;place-items:center;border:0;cursor:pointer;
+  background:rgba(255,255,255,.06);border-radius:12px;color:var(--lm-cream);
+  transition:background .2s;padding:0
+}
+.sitebar .iconbtn:hover{background:rgba(255,255,255,.13)}
+.sitebar .iconbtn svg{width:19px;height:19px}
+body.has-sitebar{padding-top:64px}
+@media(max-width:820px){
+  .sitebar{height:58px;gap:.4rem}
+  .sitebar .brand img{height:31px}
+  .sitebar nav a.txt{display:none}
+  body.has-sitebar{padding-top:58px}
+}
+
+/* بحث */
+.lm-search{position:fixed;inset:0;z-index:80;display:none;background:rgba(11,4,19,.95);backdrop-filter:blur(10px);padding:clamp(1rem,6vw,4rem)}
+.lm-search.open{display:block}
+.lm-search .box{max-width:680px;margin:0 auto}
+.lm-search input{
+  width:100%;padding:1rem 1.2rem;border-radius:14px;border:1px solid var(--lm-line);
+  background:var(--lm-stage);color:var(--lm-cream);font-family:"Cairo",sans-serif;font-size:1.02rem
+}
+.lm-search input::placeholder{color:rgba(247,241,252,.45)}
+.lm-search ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.5rem;max-height:60vh;overflow:auto}
+.lm-search li a{display:block;padding:.75rem 1rem;border:1px solid var(--lm-line);border-radius:12px;background:rgba(255,255,255,.03);color:var(--lm-cream);text-decoration:none;font-family:"Cairo",sans-serif}
+.lm-search li a:hover{background:rgba(201,161,95,.1)}
+.lm-search li small{display:block;color:rgba(247,241,252,.55);font-size:.8rem}
+.lm-search .close{margin-top:1rem;background:none;border:0;color:var(--lm-gold);font-family:"Cairo",sans-serif;font-size:.9rem;cursor:pointer}
+
+/* البار السفلي */
+.bottombar{
+  position:fixed;bottom:0;inset-inline:0;z-index:70;display:none;
+  grid-template-columns:repeat(4,1fr);
+  background:rgba(11,4,19,.95);backdrop-filter:blur(14px);
+  border-top:1px solid rgba(255,255,255,.08);
+  padding-bottom:env(safe-area-inset-bottom);
+  font-family:"Cairo",sans-serif;
+}
+.bottombar a{
+  display:flex;flex-direction:column;align-items:center;gap:.18rem;
+  padding:.55rem .3rem .6rem;font-size:.72rem;font-weight:600;
+  color:rgba(247,241,252,.78);text-decoration:none
+}
+.bottombar a[aria-current]{color:var(--lm-gold)}
+.bottombar svg{width:20px;height:20px}
+@media(max-width:860px){
+  .bottombar{display:grid}
+  body.has-sitebar{padding-bottom:70px}
+}
