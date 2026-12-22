@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#4a1c3d">
+<title>كريم لوميير المضاد للتجاعيد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=El+Messiri:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --wine:#4a1c3d;
+    --wine-2:#572349;
+    --gold:#c9a24a;
+    --cream:#fbf7f4;
+    --ink:#2b2027;
+    --muted:#7c6b73;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  .page{
+    max-width:440px;
+    margin:0 auto;
+    min-height:100dvh;
+    display:flex;
+    flex-direction:column;
+    padding:calc(20px + env(safe-area-inset-top)) 20px calc(18px + env(safe-area-inset-bottom));
+  }
+  .logo{
+    display:block;
+    height:34px;
+    width:auto;
+    margin:0 auto;
+  }
+  .rule{
+    width:46px;height:2px;
+    margin:14px auto 16px;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  }
+  h1{
+    font-family:'El Messiri','Cairo',serif;
+    font-weight:700;
+    font-size:clamp(23px,6.6vw,29px);
+    line-height:1.45;
+    text-align:center;
+    margin:0 0 18px;
+  }
+  .shot{
+    margin:0;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 14px 34px rgba(74,28,61,.16);
+    background:#efe6ee;
+  }
+  .shot img{
+    display:block;
+    width:100%;
+    height:auto;
+    aspect-ratio:1/1;
+    object-fit:cover;
+  }
+  .buy{padding-top:20px}
+  .price{
+    display:flex;
+    align-items:baseline;
+    justify-content:center;
+    gap:6px;
+    color:var(--wine);
+    font-weight:700;
+    line-height:1.1;
+  }
+  .price .from{font-size:15px;font-weight:600;color:var(--muted)}
+  .price .num{font-size:33px;letter-spacing:-.5px}
+  .price .cur{font-size:16px}
+  .variants{
+    margin:7px 0 17px;
+    text-align:center;
+    font-size:13px;
+    color:var(--muted);
+  }
+  .cta{
+    display:block;
+    text-align:center;
+    text-decoration:none;
+    color:#fff;
+    font-weight:700;
+    font-size:18px;
+    padding:17px 16px;
+    border-radius:15px;
+    border:1px solid rgba(201,162,74,.55);
+    background:linear-gradient(180deg,var(--wine-2),var(--wine));
+    box-shadow:0 10px 24px rgba(74,28,61,.28);
+    -webkit-tap-highlight-color:transparent;
+  }
+  .cta:active{transform:translateY(1px);box-shadow:0 6px 16px rgba(74,28,61,.26)}
+  .trust{
+    margin:11px 0 0;
+    text-align:center;
+    font-size:12.5px;
+    color:var(--muted);
+  }
+  footer{
+    margin-top:auto;
+    padding-top:24px;
+    text-align:center;
+    font-size:11px;
+    line-height:1.7;
+    color:#a2949b;
+  }
+
+  @media (max-height:720px){
+    .page{padding-top:calc(14px + env(safe-area-inset-top))}
+    .logo{height:28px}
+    .rule{margin:10px auto 12px}
+    h1{font-size:22px;margin-bottom:14px}
+    .shot img{aspect-ratio:5/4}
+    .buy{padding-top:14px}
+    .price .num{font-size:29px}
+    .variants{margin:6px 0 12px}
+    .cta{padding:15px 14px;font-size:17px}
+    footer{padding-top:14px}
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <img class="logo" src="new/11-29-logo.png" width="240" height="138" alt="Lomuier">
+  <div class="rule"></div>
+
+  <h1>كريم لوميير المضاد للتجاعيد</h1>
+
+  <figure class="shot">
+    <img src="new/23-13-47-hero.webp" width="1000" height="1000" alt="كريم لوميير المضاد للتجاعيد بتركيزات +40 و+50 و+60" fetchpriority="high" decoding="async">
+  </figure>
+
+  <div class="buy">
+    <div class="price">
+      <span class="from">من</span>
+      <span class="num">255</span>
+      <span class="cur">ج.م</span>
+    </div>
+    <p class="variants">تركيزات <bdi dir="ltr">+40</bdi> و <bdi dir="ltr">+50</bdi> و <bdi dir="ltr">+60</bdi></p>
+    <a class="cta" href="https://lomuier-cosmetics.myeasyorders.com/products/lomuier-collagen-cream">اطلبي الآن</a>
+    <p class="trust">الدفع عند الاستلام · شحن لكل محافظات مصر</p>
+  </div>
+
+  <footer>Lomuier · مسجل بهيئة الدواء المصرية COSMTOL26129208</footer>
+</main>
+</body>
+</html>
