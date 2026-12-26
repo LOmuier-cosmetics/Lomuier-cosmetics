@@ -2,200 +2,494 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lomuier.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://lomuier.com/new/1-new-hero-products.webp</image:loc>
+      <image:title>علب وبرطمانات Lomuier Collagen Cream — النسخ +40 و+50 و+60</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/new/39-front_hi.jpg</image:loc>
-      <image:title>علبة كريم كولاجين لوميير Lomuier</image:title>
+      <image:loc>https://lomuier.com/new/17-2-v3-card40.webp</image:loc>
+      <image:title>علبة Lomuier</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/new/2-hero3boxes.jpg</image:loc>
-      <image:title>علب لوميير الثلاثة +40 و+50 و+60</image:title>
+      <image:loc>https://lomuier.com/new/23-13-47-hero.webp</image:loc>
+      <image:title>برطمانات Lomuier كولاجين على رخام بنفسجي</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/images/real.jpg</image:loc>
-      <image:title>برطمان كريم كولاجين لوميير ٥٠ جم</image:title>
+      <image:loc>https://lomuier.com/new/1-ad-720.webp</image:loc>
+      <image:title>عبوة كريم لوميير كولاجين +40 وسط الكريم، وحواليها شرح الكولاجين والببتيدات وحمض الهيالورونيك</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/images/box40.jpg</image:loc>
-      <image:title>علبة لوميير +40</image:title>
+      <image:loc>https://lomuier.com/new/11-1-real60fix.webp</image:loc>
+      <image:title>علبة Lomuier +60 الحقيقية</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/images/box50.jpg</image:loc>
-      <image:title>علبة لوميير +50</image:title>
+      <image:loc>https://lomuier.com/new/17-2-v3-card40.webp</image:loc>
+      <image:title>علبة Lomuier +40</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/images/box60.jpg</image:loc>
-      <image:title>علبة لوميير +60</image:title>
+      <image:loc>https://lomuier.com/new/20-3-v3-card50.webp</image:loc>
+      <image:title>علبة Lomuier +50</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/22-4-v3-card60.webp</image:loc>
+      <image:title>علبة Lomuier +60</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/24-15-41-g1_hands.webp</image:loc>
+      <image:title>لمسة تصنع الفرق</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/25-16-42-g2_busts.webp</image:loc>
+      <image:title>لكل عمر جرعته</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/27-18-44-g4_queen.webp</image:loc>
+      <image:title>سر جمال الملكات</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/24-15-41-g1_hands.webp</image:loc>
+      <image:title>لمسة تصنع الفرق</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/25-16-42-g2_busts.webp</image:loc>
+      <image:title>لكل عمر جرعته</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/27-18-44-g4_queen.webp</image:loc>
+      <image:title>سر جمال الملكات</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/26-17-43-g3_paint.webp</image:loc>
+      <image:title>جرعة كولاجين</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/28-19-45-g5_fountain.webp</image:loc>
+      <image:title>Lomuier كولاجين</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/29-20-46-g6_silk.webp</image:loc>
+      <image:title>Reveal your glow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/26-17-43-g3_paint.webp</image:loc>
+      <image:title>جرعة كولاجين</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/28-19-45-g5_fountain.webp</image:loc>
+      <image:title>Lomuier كولاجين</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/29-20-46-g6_silk.webp</image:loc>
+      <image:title>Reveal your glow</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/30-real.webp</image:loc>
+      <image:title>برطمان وعلب Lomuier الحقيقية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/10-1-cta50.webp</image:loc>
+      <image:title>علبة Lomuier +50 الحقيقية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-1-real60fix.webp</image:loc>
+      <image:title>علبة Lomuier +60 الحقيقية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/9-1-81-feat-renew.webp</image:loc>
+      <image:title>Lomuier كولاجين كريم — ترطيب وتجديد ونضارة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/21-4-82-feat-glow.webp</image:loc>
+      <image:title>Lomuier — إشراقة البشرة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/18-3-83-feat-ingredients.webp</image:loc>
+      <image:title>المكونات الأساسية وطريقة الاستخدام — Lomuier كولاجين كريم</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lomuier.com/new/13-1-rev-card-a.webp</image:loc>
-      <image:title>عميلة بتجرب كريم كولاجين لوميير</image:title>
-      <image:caption>عميلة تمسك علبة كريم كولاجين لوميير في صورة من تجربة المنتج.</image:caption>
+      <image:title>لقطة من فيديو عميلة ماسكة علب Lomuier كولاجين</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lomuier.com/new/16-2-rev-card-b.webp</image:loc>
-      <image:title>عميلة تعرض كريم كولاجين لوميير داخل صيدلية</image:title>
-      <image:caption>عميلة تعرض عبوة كريم كولاجين لوميير داخل صيدلية.</image:caption>
+      <image:title>لقطة من فيديو عميلة في صيدلية ماسكة علبة Lomuier كولاجين</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lomuier.com/new/12-1-rev-card-1.webp</image:loc>
-      <image:title>عميلة تستخدم كريم كولاجين لوميير +40</image:title>
-      <image:caption>عميلة تضع الكريم بجوار علبة لوميير +40 والبرطمان.</image:caption>
+      <image:title>لقطة من فيديو عميلة مع كريم Lomuier كولاجين</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lomuier.com/new/15-2-rev-card-2.webp</image:loc>
-      <image:title>عميلتان تعرضان علب كريم كولاجين لوميير</image:title>
-      <image:caption>عميلتان تعرضان علب كريم كولاجين لوميير معًا.</image:caption>
+      <image:title>لقطة من فيديو عميلتين مع علب Lomuier كولاجين</image:title>
     </image:image>
     <image:image>
       <image:loc>https://lomuier.com/new/19-3-rev-card-3.webp</image:loc>
-      <image:title>عميلة تمسك برطمان كريم كولاجين لوميير</image:title>
-      <image:caption>عميلة تعرض برطمان كريم كولاجين لوميير في صورة من تجربة المنتج.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lomuier.com/collagen-story.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <image:image>
-      <image:loc>https://lomuier.com/new/2-hero3boxes.jpg</image:loc>
-      <image:title>علب كريم كولاجين لوميير</image:title>
+      <image:title>لقطة من فيديو عميلة ماسكة برطمان Lomuier كولاجين</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/images/real.jpg</image:loc>
-      <image:title>كريم كولاجين لوميير</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lomuier.com/collagen-cream-guide.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <image:image>
-      <image:loc>https://lomuier.com/images/real.jpg</image:loc>
-      <image:title>كريم كولاجين لوميير ٥٠ جم</image:title>
+      <image:loc>https://lomuier.com/new/10-1-cta50.webp</image:loc>
+      <image:title>علبة Lomuier +50 الحقيقية</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/new/2-hero3boxes.jpg</image:loc>
-      <image:title>العلب الثلاثة لوميير</image:title>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lomuier.com/40-50-60-difference.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
-      <image:loc>https://lomuier.com/images/box40.jpg</image:loc>
-      <image:title>لوميير +40</image:title>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/images/box50.jpg</image:loc>
-      <image:title>لوميير +50</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lomuier.com/images/box60.jpg</image:loc>
-      <image:title>لوميير +60</image:title>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://lomuier.com/when-to-start-collagen.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://lomuier.com/collagen-cream-before-bed.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <image:image>
-      <image:loc>https://lomuier.com/new/2-hero3boxes.jpg</image:loc>
-      <image:title>علب لوميير +40 و+50 و+60</image:title>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/images/real.jpg</image:loc>
-      <image:title>برطمان كريم كولاجين لوميير</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lomuier.com/cream-collagen.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <image:image>
-      <image:loc>https://lomuier.com/new/23-13-47-hero.webp</image:loc>
-      <image:title>كريم كولاجين لوميير</image:title>
+      <image:loc>https://lomuier.com/4-m-quiet-portrait.webp</image:loc>
+      <image:title>بورتريه هادي في ضوء طبيعي</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://lomuier.com/images/box40.jpg</image:loc>
-      <image:title>علبة لوميير +40</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lomuier.com/collagen-cream-face.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <image:image>
-      <image:loc>https://lomuier.com/2-k-applying-cream.webp</image:loc>
-      <image:title>طريقة استخدام كريم كولاجين لوميير</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lomuier.com/images/real.jpg</image:loc>
-      <image:title>كريم كولاجين لوميير</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lomuier.com/egyptian-collagen-cream.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <image:image>
-      <image:loc>https://lomuier.com/new/39-front_hi.jpg</image:loc>
-      <image:title>واجهة علبة كريم كولاجين لوميير</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://lomuier.com/images/real.jpg</image:loc>
-      <image:title>برطمان كريم كولاجين لوميير</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lomuier.com/cream-collagen-oily-skin.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <image:image>
-      <image:loc>https://lomuier.com/images/box40.jpg</image:loc>
-      <image:title>لوميير +40 للبشرة الدهنية</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lomuier.com/cream-collagen-dry-skin.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <image:image>
-      <image:loc>https://lomuier.com/images/box50.jpg</image:loc>
-      <image:title>لوميير +50 للبشرة الجافة</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://lomuier.com/cream-collagen-sensitive-skin.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <image:image>
-      <image:loc>https://lomuier.com/images/real.jpg</image:loc>
-      <image:title>كريم كولاجين لوميير للبشرة الحساسة</image:title>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://lomuier.com/collagen-cream-benefits.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/3-new-face-daylight.webp</image:loc>
+      <image:title>بشرة طبيعية بضوء نهار، المسام والملمس باينين من غير ريتوش</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://lomuier.com/collagen-cream-before-bed.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://lomuier.com/collagen-cream-face.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/2-k-applying-cream.webp</image:loc>
+      <image:title>كريم كولاجين للوجه بيتحط على البشرة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/5-n-morning-routine.webp</image:loc>
+      <image:title>روتين الصبح: كريم كولاجين على الوجه في ضوء النهار</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/6-p-patch-test.webp</image:loc>
+      <image:title>اختبار نقطة صغيرة من كريم الكولاجين على منطقة صغيرة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/3-l-neck-collarbone.webp</image:loc>
+      <image:title>الرقبة وخط الفك بعد ترطيب البشرة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://lomuier.com/cream-collagen-combination-skin.html</loc>
-    <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lomuier.com/collagen-cream-neck.html</loc>
-    <lastmod>2026-12-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lomuier.com/does-collagen-cream-plump-face.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <loc>https://lomuier.com/collagen-cream-guide.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/4-m-quiet-portrait.webp</image:loc>
+      <image:title>بورتريه هادي في ضوء طبيعي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/8-g1a.jpg</image:loc>
+      <image:title>كوب مية وضوء بيسقط على سطح أبيض</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/9-g1b.jpg</image:loc>
+      <image:title>كرة بنفسجية شفافة بخيوط ذهبية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/10-g1c.jpg</image:loc>
+      <image:title>نسيج ليفي دقيق بقطرات مية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/3-new-face-daylight.webp</image:loc>
+      <image:title>بشرة طبيعية بضوء نهار، المسام والملمس باينين من غير ريتوش</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/3-l-neck-collarbone.webp</image:loc>
+      <image:title>بروفايل جانبي للرقبة وخط الفك</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/2-k-applying-cream.webp</image:loc>
+      <image:title>بتدهن الكريم على وشها</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/5-n-morning-routine.webp</image:loc>
+      <image:title>روتين الصبح: كريم على الوش في ضوء النهار</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/6-p-patch-test.webp</image:loc>
+      <image:title>اختبار نقطة صغيرة من الكريم على منطقة صغيرة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/1-j-skin-closeup.webp</image:loc>
+      <image:title>كلوز أب لبشرة بلمعة طبيعية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier.com/collagen-cream-men.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/men-hero.webp</image:loc>
+      <image:title>راجل بيحط كريم كولاجين لوميير على وشه والعلبة جنبه</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/collagen-cream-neck.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/collagen-story.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/22-f-bw-portrait.webp</image:loc>
+      <image:title>بورتريه أبيض وأسود: وش وإيد على الوش</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/17-a-face-daylight.webp</image:loc>
+      <image:title>وجه بشرة قريبة في ضوء نهار طبيعي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/24-b-cream-pour.webp</image:loc>
+      <image:title>كريم بيتساقط من أنبوب زجاجي على خلفية بيضاء</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/19-c-cream-folds.webp</image:loc>
+      <image:title>ماكرو لنسيج الكريم الأبيض</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/20-d-raw-purple.webp</image:loc>
+      <image:title>مواد خام: بودرة وبلورات على خلفية بنفسجية داكنة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/12-r6-three-boxes.jpg</image:loc>
+      <image:title>علب Lomuier التلاتة +40 و+50 و+60</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/21-e-cream-discs.webp</image:loc>
+      <image:title>أقراص كريم وبرطامات كريم على خلفية بيضاء من فوق</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/23-g-profile-leaves.webp</image:loc>
+      <image:title>بروفايل جانبي بين أوراق نبات</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/cream-collagen-combination-skin.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/1-j-skin-closeup.webp</image:loc>
+      <image:title>كلوز أب لبشرة بلمعة طبيعية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/cream-collagen-dry-skin.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/images/box50.jpg</image:loc>
+      <image:title>علبة كريم كولاجين لوميير +50 للبشرة الجافة</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/cream-collagen-oily-skin.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/17-2-v3-card40.webp</image:loc>
+      <image:title>علبة كريم كولاجين لوميير +40 للبشرة الدهنية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/cream-collagen-sensitive-skin.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/images/real.jpg</image:loc>
+      <image:title>برطمان وعلب كريم كولاجين لوميير الحقيقية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/cream-collagen.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/images/hero.jpg</image:loc>
+      <image:title>برطمان كريم كولاجين لوميير مع علب +40 و+50 و+60</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/30-real.webp</image:loc>
+      <image:title>برطمان وعلب كريم كولاجين لوميير الحقيقية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/2-hero3boxes.jpg</image:loc>
+      <image:title>علب كريم كولاجين لوميير +40 و+50 و+60</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/does-collagen-cream-plump-face.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/17-a-face-daylight.webp</image:loc>
+      <image:title>وجه بشرة قريبة في ضوء نهار طبيعي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/egyptian-collagen-cream.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/images/real.jpg</image:loc>
+      <image:title>برطمان كريم كولاجين لوميير مع العلب الحقيقية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/48-ing_ar_hi.jpg</image:loc>
+      <image:title>قائمة مكونات كريم كولاجين لوميير بالعربي</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier.com/shop.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/17-2-v3-card40.webp</image:loc>
+      <image:title>علبة Lomuier +40</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/20-3-v3-card50.webp</image:loc>
+      <image:title>علبة Lomuier +50</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/22-4-v3-card60.webp</image:loc>
+      <image:title>علبة Lomuier +60</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/when-to-start-collagen.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
   </url>
 </urlset>
