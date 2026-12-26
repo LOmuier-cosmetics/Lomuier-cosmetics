@@ -479,9 +479,25 @@
       <image:loc>https://lomuier.com/new/22-4-v3-card60.webp</image:loc>
       <image:title>علبة Lomuier +60</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://lomuier.com/when-to-start-collagen.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier — Age just a number</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
+      <image:title>Lomuier</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lomuier.com/contact.html</loc>
     <lastmod>2026-12-26</lastmod>
     <image:image>
       <image:loc>https://lomuier.com/new/11-29-logo.png</image:loc>
