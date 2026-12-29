@@ -224,6 +224,15 @@ gtag('config', 'G-PZC5GX82TP');
 .rev-row figure{margin:0;flex:none;width:min(80vw,344px);aspect-ratio:4/5;scroll-snap-align:center;border-radius:16px;overflow:hidden;background:#150A22;box-shadow:0 0 0 1px rgba(231,200,142,.22),0 30px 60px -34px rgba(0,0,0,.95)}
 .rev-row img{display:block;width:100%;height:100%;object-fit:cover}
 @media(min-width:900px){.rev-row{gap:1.1rem}}
+/* 6c-1 · كارت فيديو رأي عميلة (أول كارت) */
+.rev-row{align-items:center}
+.rev-row .rev-video{position:relative;aspect-ratio:auto;display:block;background:#150A22;box-shadow:0 0 0 1px rgba(231,200,142,.34),0 30px 60px -34px rgba(0,0,0,.95)}
+.rev-video video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#0B0413}
+.rev-vchip{position:absolute;inset-block-start:11px;inset-inline-start:11px;display:inline-flex;align-items:center;gap:.3rem;margin:0;padding:.3rem .55rem .34rem;border:0;border-radius:999px;background:rgba(11,4,19,.66);box-shadow:0 0 0 1px rgba(231,200,142,.7),0 6px 16px -8px rgba(0,0,0,.9);color:#E7C88E;font-family:"Cairo",system-ui,sans-serif;font-size:.72rem;font-weight:600;line-height:1;cursor:pointer;transition:opacity .22s ease,transform .22s ease}
+.rev-vchip svg{width:11px;height:11px;flex:none;fill:#E7C88E}
+.rev-vchip bdi{font-family:"Montserrat",sans-serif;font-weight:600;color:#EFE3FB;direction:ltr;unicode-bidi:isolate;letter-spacing:.02em}
+.rev-vchip:hover{transform:scale(1.04)}
+.rev-video.playing .rev-vchip{opacity:0;pointer-events:none}
 /* v10 · mockup cards fill the 5:4 frame */
 .card .cimg img{aspect-ratio:5/4;object-fit:cover;object-position:center}
 /* v12 · شريط الحكاية وروابط الفوتر */
@@ -507,12 +516,35 @@ gtag('config', 'G-PZC5GX82TP');
       <p class="sub">تجارب واقعية</p>
     </div>
     <div class="rev-row" id="revRow">
+      <figure class="rev-video" id="revVideoCard">
+        <video id="revVideo" controls playsinline preload="none" width="720" height="1280" poster="new/rev-video-lomuier-poster.webp" aria-label="رأي عميلة في كريم لوميير كولاجين — فيديو">
+          <source src="new/rev-video-lomuier.mp4" type="video/mp4">
+          <a href="new/rev-video-lomuier.mp4">تشغيل الفيديو</a>
+        </video>
+        <button class="rev-vchip" type="button" aria-label="تشغيل فيديو رأي العميلة">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6L19 12 8 5.2z"/></svg> <bdi>0:34</bdi>
+        </button>
+      </figure>
       <figure><img loading="lazy" decoding="async" src="new/13-1-rev-card-a.webp" srcset="new/13-1-rev-card-a-540.webp 540w, new/13-1-rev-card-a.webp 1080w" sizes="(max-width: 640px) 88vw, 380px" width="1080" height="1350" alt="لقطة من فيديو عميلة ماسكة علب Lomuier كولاجين"></figure>
       <figure><img loading="lazy" decoding="async" src="new/16-2-rev-card-b.webp" srcset="new/16-2-rev-card-b-540.webp 540w, new/16-2-rev-card-b.webp 1080w" sizes="(max-width: 640px) 88vw, 380px" width="1080" height="1350" alt="لقطة من فيديو عميلة في صيدلية ماسكة علبة Lomuier كولاجين"></figure>
       <figure><img loading="lazy" decoding="async" src="new/12-1-rev-card-1.webp" srcset="new/12-1-rev-card-1-540.webp 540w, new/12-1-rev-card-1.webp 1080w" sizes="(max-width: 640px) 88vw, 380px" width="1080" height="1350" alt="لقطة من فيديو عميلة مع كريم Lomuier كولاجين"></figure>
       <figure><img loading="lazy" decoding="async" src="new/15-2-rev-card-2.webp" srcset="new/15-2-rev-card-2-540.webp 540w, new/15-2-rev-card-2.webp 1080w" sizes="(max-width: 640px) 88vw, 380px" width="1080" height="1350" alt="لقطة من فيديو عميلتين مع علب Lomuier كولاجين"></figure>
       <figure><img loading="lazy" decoding="async" src="new/19-3-rev-card-3.webp" srcset="new/19-3-rev-card-3-540.webp 540w, new/19-3-rev-card-3.webp 1080w" sizes="(max-width: 640px) 88vw, 380px" width="1080" height="1350" alt="لقطة من فيديو عميلة ماسكة برطمان Lomuier كولاجين"></figure>
     </div>
+    <script>
+    (function(){
+      var card=document.getElementById('revVideoCard'); if(!card) return;
+      var v=document.getElementById('revVideo'), c=card.querySelector('.rev-vchip');
+      if(!v||!c) return;
+      c.addEventListener('click',function(e){
+        e.preventDefault();
+        if(v.paused){ var p=v.play(); if(p&&p.catch){ p.catch(function(){ card.classList.remove('playing'); }); } }
+        else { v.pause(); }
+      });
+      v.addEventListener('play',function(){ card.classList.add('playing'); });
+      v.addEventListener('ended',function(){ card.classList.remove('playing'); });
+    })();
+    </script>
   </section>
 
   <!-- 6d · دليل كريم الكولاجين -->
